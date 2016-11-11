@@ -1,0 +1,2 @@
+ - [README.md](https://github.com/web-animations/web-animations-js/blob/master/README.md)
+ - [CONTRIBUTING.md](https://github.com/web-animations/web-animations-js/blob/master/CONTRIBUTING.md)
